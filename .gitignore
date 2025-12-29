@@ -1,0 +1,17 @@
+# Data (DO NOT COMMIT)
+data/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Environments
+.env
+.venv
